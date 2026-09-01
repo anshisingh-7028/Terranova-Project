@@ -1,16 +1,86 @@
-# React + Vite
+# 🌱 Terranova
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> A modern and responsive web application focused on presenting nature and environmental content through an engaging user interface.
 
-Currently, two official plugins are available:
+## 🚀 Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Terranova is a responsive web project designed around nature and environmental themes.
 
-## React Compiler
+The project focuses on creating a visually appealing interface while demonstrating frontend development, responsive layouts and reusable components.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+* 🌱 Nature-focused content
+* 🌍 Environmental theme
+* 🖼️ Visual content presentation
+* 📱 Responsive design
+* 🎨 Modern user interface
+* 🧩 Reusable components
+* ⚡ Smooth browsing experience
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript
+* React.js
+* Tailwind CSS
+* Vite
+
+## 📂 Project Structure
+
+```text id="h3k9qn"
+Terranova/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   └── App.jsx
+│
+├── public/
+└── README.md
+```
+
+## ⚙️ Installation
+
+```bash id="0z5x9m"
+git clone YOUR_REPOSITORY_URL
+cd terranova
+npm install
+npm run dev
+```
+
+## 📸 Screenshots
+
+Add screenshots of:
+
+* Home page
+* Nature sections
+* Content pages
+* Navigation
+* Responsive mobile view
+
+## 🧠 What I Learned
+
+* React.js
+* JavaScript
+* Responsive design
+* Tailwind CSS
+* Component architecture
+* UI/UX development
+
+## 🔮 Future Improvements
+
+* Dynamic content
+* Backend integration
+* User authentication
+* Environmental data API
+* Search functionality
+* Interactive maps
+
+## 👩‍💻 Author
+
+**Anshika Singh**
+
+Full Stack Developer | MERN Stack | Java Full Stack
